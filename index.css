@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+:root {
+    --rhl-input-border-color: #000;
+    --rhl-input-border-thickness: 2px;
+    --rhl-input-focus-border-color: #0a0;
+    --rhl-input-error-border-color: #dc2626;
+  }
